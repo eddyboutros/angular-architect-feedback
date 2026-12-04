@@ -17,15 +17,15 @@ body:
     id: plugin-version
     attributes:
       label: Plugin version
-      description: Find this in Settings → Plugins → Angular Architect. Format like "2.2.2".
-      placeholder: "2.2.2"
+      description: Find this in Settings → Plugins → Angular Architect. Format like "2.3.0".
+      placeholder: "2.3.0"
     validations:
       required: true
 
   - type: input
     id: ide-version
     attributes:
-      label: IntelliJ / WebStorm version
+      label: IDE and version
       description: Help → About shows this. Include the build number, e.g. "IntelliJ IDEA 2025.2 (Build IC-252.15992)".
       placeholder: "IntelliJ IDEA 2025.2 (Build IC-252.15992)"
     validations:
@@ -56,11 +56,11 @@ body:
     id: license
     attributes:
       label: License
-      description: Since 2.0.0 the plugin is free and Pro. Help → Register shows your license state. Billing and refund questions go to JetBrains sales support, not this tracker.
+      description: Since 2.3.0 every feature needs a license or the 7-day trial. Help → Register shows which one you have. Billing and refund questions go to JetBrains sales support, not this tracker.
       options:
-        - Free (no license)
-        - Pro trial
-        - Pro license
+        - Trial
+        - Paid license
+        - No license or trial
         - Not sure
     validations:
       required: true
@@ -74,17 +74,17 @@ body:
         - Code generators
         - Feature Graph / navigation / diagrams
         - Quality, Catalog or Insights scans
-        - Kubernetes panel / Deploy wizard (Pro)
-        - Upgrade Readiness / migration hints / Migration Insights (Pro)
-        - Error Analysis (Pro)
-        - Unit Tests tab (Pro)
-        - MCP server (Pro)
-        - OpenAPI Studio (Pro)
-        - Provenance X-Ray (Pro)
-        - Impact Analysis dialog (Pro)
-        - AI Prompt export / Copy Architecture Context (Pro)
-        - Dev-server launcher (Pro)
-        - Licensing (a feature locked or unlocked when it shouldn't be)
+        - Kubernetes panel / Deploy wizard
+        - Upgrade Readiness / migration hints / Migration Insights
+        - Error Analysis
+        - Unit Tests tab
+        - MCP server
+        - OpenAPI Studio
+        - Provenance X-Ray
+        - Impact Analysis dialog
+        - AI Prompt export / Copy Architecture Context
+        - Dev-server launcher
+        - Licensing (locked although a license or trial is active)
         - Other
     validations:
       required: true
@@ -104,7 +104,7 @@ body:
     attributes:
       label: What did you expect to happen?
       placeholder: |
-        The Performance tab should display the per-component grades and issue list as it did before I upgraded to 2.2.2.
+        The Performance tab should display the per-component grades and issue list as it did before I upgraded to 2.3.0.
     validations:
       required: true
 

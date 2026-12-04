@@ -62,7 +62,6 @@ body:
         - Provenance X-Ray
         - Impact Analysis
         - Dev-server launcher
-        - Free / Pro split (what belongs in which tier)
         - Settings page
         - Not sure
     validations:

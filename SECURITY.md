@@ -23,10 +23,10 @@ I will reply within a few days and aim to fix it in the next release. If it is s
 
 ## In scope
 
-- The Angular Architect plugin as published on JetBrains Marketplace, any version, free and Pro features.
+- The Angular Architect plugin as published on JetBrains Marketplace, any version.
 - The Kubernetes panel and the Deploy wizard: the commands they run through your `kubectl` and Helm, the confirmations, the read-only mode, and how Secret values and saved reports are handled.
 - The MCP server: that it only listens on localhost, how it handles tokens, and that its tools cannot modify files.
-- The license check, if it can be made to leak data or run code. Using Pro features without a license is not a risk to users, but I would still like to hear about it by email.
+- The license check, if it can be made to leak data or run code. Using the plugin without a license is not a risk to users, but I would still like to hear about it by email.
 - The data catalogs bundled with the plugin (`angular-metadata`, `angular-schematics-surface`, `angular-templates`, `angular-upstream`, `angular-compat`, `angular-upgrade`), if one of them could be crafted to make the plugin run code or leak data.
 
 ## Out of scope

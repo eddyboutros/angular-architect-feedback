@@ -10,10 +10,10 @@ The issue forms ask for most of what I need. A few more things make a report eas
 - Include the smallest example that shows the problem. For a false positive, a five-line component and one line of template is usually enough. I don't need your whole workspace.
 - Search the [existing issues](../../issues?q=is%3Aissue) first. If yours is already there, a 👍 on it tells me more than a duplicate does.
 - Give the plugin, IDE and Angular versions. A bug on Angular 18 often does not reproduce on Angular 20, and without the versions I have to guess.
-- Say which tier you are on. Since 2.0.0 the plugin has a free tier and a Pro tier, and "the tab doesn't work" means something different on each.
+- Say whether you are on a trial, a paid license or neither. Since 2.3.0 every feature needs a license, so a locked window and a broken one can look the same.
 - If the report involves Kubernetes, remove cluster names, hostnames, tokens and Secret values from logs and screenshots. Issues here are public.
 
-Questions about purchases, invoices and refunds go to [JetBrains sales support](https://sales.jetbrains.com/hc/en-gb), because JetBrains sells the licenses. If a Pro feature stays locked although your license is active, that is a plugin bug, so please file it here.
+Questions about purchases, invoices and refunds go to [JetBrains sales support](https://sales.jetbrains.com/hc/en-gb), because JetBrains sells the licenses. If the plugin stays locked although your license or trial is active, that is a plugin bug, so please file it here.
 
 ## 2. Vote and discuss
 
@@ -25,11 +25,10 @@ For anything open-ended, such as "how would you approach X" or "does anyone else
 
 - [Leave a review](https://plugins.jetbrains.com/plugin/31306-angular-architect/reviews) on JetBrains Marketplace. A sentence about what you use the plugin for is more useful to other people than stars alone.
 - Tell another Angular developer. Most people find the plugin by word of mouth.
-- If the Pro features are useful to you, buy a license. If you only use the free tier and want to give something back, see [DONATE.md](./DONATE.md).
 
 ## Response times
 
-I try to reply to every issue within a week. Harder bugs and bigger feature requests take longer, and you will often get an answer like "I'll look at this for the next minor release". Reports from free and Pro users go through the same queue.
+I try to reply to every issue within a week. Harder bugs and bigger feature requests take longer, and you will often get an answer like "I'll look at this for the next minor release".
 
 If two weeks pass without a reply from me, please comment and mention `@eddyboutros`. GitHub notifications do get lost sometimes.
 

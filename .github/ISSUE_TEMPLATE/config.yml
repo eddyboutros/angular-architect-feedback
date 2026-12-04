@@ -12,10 +12,6 @@ contact_links:
     url: https://plugins.jetbrains.com/plugin/31306-angular-architect/reviews
     about: A review helps other Angular developers find the plugin. It takes 30 seconds.
 
-  - name: ❤️ Support the project
-    url: https://github.com/eddyboutros/angular-architect-feedback/blob/main/DONATE.md
-    about: Buying a Pro license is the best way. If you only use the free tier and want to give something back, see the DONATE guide.
-
   - name: 💳 License, billing, or refund question
     url: https://sales.jetbrains.com/hc/en-gb
     about: JetBrains sells the licenses, so invoices, refunds and payment questions go to JetBrains and not to this tracker.
